@@ -35,18 +35,16 @@ topic_v2:
     internal-label: Customer experience
 source-git-commit: 0110d2606056220c4236fe2f0e3afbfc112746e7
 workflow-type: tm+mt
-source-wordcount: 1391
+source-wordcount: '1391'
 ht-degree: 0%
-
 ---
-
 # Création et modification de rapports
 
 ![Bannière principale de cas d&#39;utilisation](assets/UseCaseReportHero.jpg)
 
 Les secteurs de la finance, de l’éducation, du marketing et autres utilisent les PDF pour partager des données avec leurs clients et parties prenantes. Les PDF facilitent le partage de documents riches, avec des tableaux, des graphiques et du contenu interactif, dans un format accessible à tous. [!DNL Adobe Acrobat Services] Les API aident ces sociétés à générer des rapports de PDF partageables à partir de Microsoft Word, Microsoft Excel, des graphiques et d’autres formats de documents divers.
 
-Supposons que vous [teniez une entreprise de suivi des réseaux sociaux](https://developer.adobe.com/document-services/use-cases/content-publishing/on-demand-report-creation). Vos clients se connectent à une partie de votre site protégée par un mot de passe pour consulter leurs analyses de campagne. Ils veulent souvent partager ces statistiques avec leurs dirigeants, leurs actionnaires, leurs donateurs ou d’autres parties prenantes. Les documents téléchargeables du PDF sont un excellent moyen pour vos clients de partager des chiffres, des graphiques, etc.
+Supposons que vous [teniez une entreprise de suivi des réseaux sociaux](https://developer.adobe.com/document-services/use-cases/content-publishing/on-demand-report-creation). Vos clients se connectent à une partie de votre site protégée par un mot de passe pour consulter leurs analyses de campagne. Ils veulent souvent partager ces statistiques avec leurs dirigeants, leurs actionnaires, leurs donateurs ou d’autres parties prenantes. Les documents téléchargeables du PDF sont un excellent moyen pour vos clients de partager des numéros, des graphes, etc.
 
 En incorporant l&#39;[API PDF Services](https://developer.adobe.com/document-services/apis/pdf-services) à votre site Web, vous pouvez générer des rapports de PDF où que vous soyez pour chaque client. Vous pouvez créer des mots de PDF, puis les regrouper en un seul rapport pratique que vos clients pourront télécharger et transmettre à leurs parties prenantes.
 
@@ -64,7 +62,7 @@ Dans ce tutoriel pratique, découvrez comment utiliser le SDK des services PDF d
 
 >[!NOTE]
 >
->Ce tutoriel ne traite pas des bonnes pratiques de Node.js ni de la sécurisation de vos applications web. Certaines zones du site Web sont accessibles au public et la dénomination des documents peut ne pas être conviviale pour la production. Pour discuter de la meilleure approche possible pour concevoir un système comme celui-ci, consultez vos architectes et ingénieurs.
+>Ce tutoriel ne traite pas des bonnes pratiques de Node.js ni de la sécurisation de vos applications web. Certaines zones du site Web sont exposées pour un usage public et la dénomination des documents peut ne pas être conviviale pour la production. Pour discuter de la meilleure approche possible pour concevoir un système comme celui-ci, consultez vos architectes et ingénieurs.
 
 Vous disposez ici d’une application web Express.js de base comprenant une zone Rapports client et une section Administrateur. Cette application peut présenter des rapports pour des campagnes sur les médias sociaux. Par exemple, il peut indiquer le nombre de clics sur une publicité.
 
@@ -119,7 +117,7 @@ $ npm install --save @adobe/documentservices-pdftools-node-sdk
 
 Avant de commencer, vous devez disposer d&#39;identifiants d&#39;API [Adobe gratuit](https://opensource.adobe.com/pdftools-sdk-docs/release/latest/index.html#getcred). Utilisez votre compte [!DNL Acrobat Services] [gratuit pendant six mois, puis prépayé](https://developer.adobe.com/document-services/pricing/main) pour seulement \$0,05 par transaction de document.
 
-Téléchargez le fichier d’archive et extrayez le fichier JSON pour obtenir les informations d’identification et la clé privée. Dans le projet d’exemple, placez le fichier dans le répertoire src.
+Téléchargez le fichier d’archive et extrayez le Fichier JSON pour les informations d’identification et la clé privée. Dans le projet d’exemple, placez le fichier dans le répertoire src.
 
 ![Capture d&#39;écran du répertoire src](assets/report_4.png)
 
@@ -213,7 +211,7 @@ console.log('Exception encountered while executing operation', err);
 }
 ```
 
-Cette méthode est disponible sous le fichier src/helpers/pdf.js et exposée dans le cadre de l’exportation du module.
+Cette méthode est disponible dans le fichier src/helpers/pdf.js et exposée dans le cadre de l’exportation de module.
 
 ```
 try {
@@ -236,7 +234,7 @@ res.status(500).render("crash", { error: error });
 
 Ce code génère un rapport compilé pour plusieurs documents d’entrée. La seule fonction ajoutée est la méthode `combinePdf` qui prend une liste de noms de chemin d&#39;accès de fichier de PDF et renvoie un seul PDF de sortie.
 
-Désormais, les clients de votre tableau de bord de médias sociaux peuvent sélectionner des rapports pertinents à partir de leur compte et les télécharger en tant que PDF pratique. Ce tableau de bord leur permet de montrer à la direction et aux autres parties prenantes le succès de leurs campagnes avec des données, des tableaux et des graphiques dans un format universellement facile à ouvrir.
+Désormais, les clients de votre tableau de bord de médias sociaux peuvent sélectionner des rapports pertinents à partir de leur compte et les télécharger en tant que PDF pratique. Ce tableau de bord leur permet de montrer à la direction et aux autres parties prenantes le succès de leurs campagnes avec des données, des tableaux et des graphes dans un format universellement facile à ouvrir.
 
 ## Marche à suivre
 
